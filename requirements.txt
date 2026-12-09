@@ -1,14 +1,14 @@
 # Core dependencies for the MLOps Roadmap repository
 numpy>=2.5.5
-pandas>=3.1.1
+pandas>=3.1.2
 matplotlib>=3.11.2
 scikit-learn>=1.9.1
 pytest>=9.2.0
-black>=26.10.1
+black>=26.12.0
 flake8>=7.5.0
 isort>=9.0.2
 jupyter>=1.1.1
-notebook>=7.6.5
+notebook>=7.6.6
 requests>=2.34.2
 python-dotenv>=1.2.4
 
