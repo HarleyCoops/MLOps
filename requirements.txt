@@ -10,5 +10,5 @@ isort>=9.0.2
 jupyter>=1.1.1
 notebook>=7.7.0
 requests>=2.34.2
-python-dotenv>=1.2.4
+python-dotenv>=1.2.5
 
